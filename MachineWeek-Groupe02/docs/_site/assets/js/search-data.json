@@ -1,0 +1,506 @@
+{"0": {
+    "doc": "2026-09-23 : découpe laser du boîtier",
+    "title": "2026-09-23 : découpe laser du boîtier",
+    "content": "Exemple de séance : supprimez ce fichier quand vous avez créé vos propres séances. Séance : planifiée · Durée : 2 h . ",
+    "url": "/journal/etudiant-1/2026-09-23.html",
+    
+    "relUrl": "/journal/etudiant-1/2026-09-23.html"
+  },"1": {
+    "doc": "2026-09-23 : découpe laser du boîtier",
+    "title": "Fait",
+    "content": "Découpe du boîtier en contreplaqué 3 mm. Premier assemblage à blanc. ",
+    "url": "/journal/etudiant-1/2026-09-23.html#fait",
+    
+    "relUrl": "/journal/etudiant-1/2026-09-23.html#fait"
+  },"2": {
+    "doc": "2026-09-23 : découpe laser du boîtier",
+    "title": "Pourquoi",
+    "content": "Les encoches étaient trop serrées : ajout d’une compensation de 0,1 mm dans le fichier de découpe (réglage mesuré sur une chute). ",
+    "url": "/journal/etudiant-1/2026-09-23.html#pourquoi",
+    
+    "relUrl": "/journal/etudiant-1/2026-09-23.html#pourquoi"
+  },"3": {
+    "doc": "2026-09-23 : découpe laser du boîtier",
+    "title": "Reste à faire",
+    "content": ". | Redécouper la face avant avec la compensation. | Demander à l’équipe électronique l’emplacement définitif du connecteur USB. | . ",
+    "url": "/journal/etudiant-1/2026-09-23.html#reste-%C3%A0-faire",
+    
+    "relUrl": "/journal/etudiant-1/2026-09-23.html#reste-à-faire"
+  },"4": {
+    "doc": "Audit de la machine",
+    "title": "Documentation technique – Fraiseuse CNC 3 axes",
+    "content": " ",
+    "url": "/audit.html#documentation-technique--fraiseuse-cnc-3-axes",
+    
+    "relUrl": "/audit.html#documentation-technique--fraiseuse-cnc-3-axes"
+  },"5": {
+    "doc": "Audit de la machine",
+    "title": "1. Présentation de la partie mécanique",
+    "content": "1.1. Commandes de déplacement . La fraiseuse CNC est contrôlée à l’aide d’une manette connectée à la carte de contrôle située à l’arrière de la machine. | Commande | Fonction | . | X+ | Déplace la fraise vers la gauche | . | X- | Déplace la fraise vers la droite | . | Y+ | Fait avancer le plateau | . | Y- | Fait reculer le plateau | . | Z+ | Fait monter la fraise | . | Z- | Fait descendre la fraise | . | OK / SPINDLE | Active la rotation de la broche | . | EXIT STEP | Sélectionne le déplacement : 0.1 – 1 – 5 – 10 | . 1.2. Identification des composants mécaniques . Nous nous sommes servis de l’intelligence artificielle pour nous aider à identifier les noms exacts de certains composants. | Composant | Fonction | . | Bloc d’alimentation | Fournit le courant électrique à la machine. | . | Chaîne porte-câbles | Guide et protège les fils électriques pendant les déplacements des axes. | . | Moteur de l’axe Y | Permet de déplacer le plateau d’avant en arrière. | . | Moteur de l’axe X | Permet de déplacer la fraise de droite à gauche. | . | Moteur de broche | Permet la rotation de la fraise. | . | Vis sans fin centrale | Permet de déplacer le plateau. | . | Vis sans fin horizontale | Permet de déplacer la fraise horizontalement. | . | Vis sans fin verticale | Permet de régler la profondeur de la fraise. | . | Carte de contrôle CNC | Contrôle les mouvements des trois axes et de la broche grâce au firmware GRBL. | . | Tête de broche et axe Z | Supportent l’outil de fraisage et permettent son déplacement vertical. | . | 4 bloqueurs | Maintiennent la pièce à usiner sur le plateau. | . 1.3. Système de guidage . Le guidage manuel se fait grâce à une manette reliée à la carte de contrôle située à l’arrière de la machine. Elle permet de contrôler les déplacements de la fraise et du plateau. 1.4. Vérification du jeu mécanique . Après vérification, nous avons constaté qu’il n’y avait pas de jeu mécanique apparent au niveau des axes. 1.5. Dimensions de la zone de travail . Les dimensions mesurées de la zone de travail sont les suivantes : . | Axe | Mouvement | Dimension | . | X | Déplacement de gauche à droite | 30 cm | . | Y | Déplacement d’avant en arrière | 30 cm | . | Z | Distance entre le bas de la fraise et le plateau | 4,6 cm | . ",
+    "url": "/audit.html#1-pr%C3%A9sentation-de-la-partie-m%C3%A9canique",
+    
+    "relUrl": "/audit.html#1-présentation-de-la-partie-mécanique"
+  },"6": {
+    "doc": "Audit de la machine",
+    "title": "2. Présentation de la partie électronique",
+    "content": "2.1. Vérification des connexions . Nous avons vérifié les différents branchements de la carte électronique. | Élément | État | Fonction / Observation | . | POWER | Bien branché | Assure l’alimentation électrique de la carte. | . | RST | Bien branché | Permet normalement de réinitialiser la carte. Aucun changement visuel constaté lors du test. | . | PROBE | Non branché | La sonde de hauteur Z n’est pas utilisée. | . | RUN | Inexistant | Connecteur absent sur ce modèle. | . | HOLD | Inexistant | Connecteur absent sur ce modèle. | . | X LIMIT | Non branché | Fin de course de l’axe X non utilisée. | . | Y LIMIT | Non branché | Fin de course de l’axe Y non utilisée. | . | Z LIMIT | Non branché | Fin de course de l’axe Z non utilisée. | . | OFLINE | Bien branché | Connexion de la manette permettant le contrôle de la fraise. | . | Ventilateur | Bien branché | Assure le refroidissement de la carte électronique. Il fonctionne correctement. | . ",
+    "url": "/audit.html#2-pr%C3%A9sentation-de-la-partie-%C3%A9lectronique",
+    
+    "relUrl": "/audit.html#2-présentation-de-la-partie-électronique"
+  },"7": {
+    "doc": "Audit de la machine",
+    "title": "",
+    "content": " ",
+    "url": "/audit.html",
+    
+    "relUrl": "/audit.html"
+  },"8": {
+    "doc": "Audit de la machine",
+    "title": "3. Configuration du firmware GRBL",
+    "content": "3.1. Version du firmware . La machine utilise le firmware suivant : . VER:1.1f.20170801 OPT:V,15,128 . GRBL est un logiciel de commande qui permet de contrôler les déplacements d’une machine CNC à partir de commandes numériques appelées G-code. 3.2. Résolution des axes – Impulsions par millimètre . Les paramètres $100, $101 et $102 définissent le nombre d’impulsions nécessaires pour déplacer chaque axe d’un millimètre. | Paramètre | Axe | Valeur | . | $100 | X | 800 pas/mm | . | $101 | Y | 800 pas/mm | . | $102 | Z | 800 pas/mm | . Une impulsion correspond théoriquement à un déplacement de : . 1 / 800 = 0,00125 mm, soit 1,25 micromètre. Cette valeur dépend du nombre de pas du moteur, du micro-pas utilisé et du déplacement effectué par la vis pour un tour complet. Exemple : . (200 × 16) / 4 = 800 pas/mm . Avec un moteur de 200 pas par tour, un micro-pas de 1/16 et une vis avançant de 4 mm par tour. 3.3. Vitesse maximale des axes . | Paramètre | Axe | Valeur (mm/min) | Valeur (mm/s) | . | $110 | X | 1000 | 16,7 | . | $111 | Y | 1000 | 16,7 | . | $112 | Z | 600 | 10 | . Ces paramètres définissent la vitesse maximale de déplacement de chaque axe. Si une vitesse supérieure est demandée dans le programme G-code, GRBL la limite à ces valeurs. 3.4. Accélération des axes . | Paramètre | Axe | Valeur | . | $120 | X | 30 mm/s² | . | $121 | Y | 30 mm/s² | . | $122 | Z | 30 mm/s² | . Ces valeurs permettent à la machine de démarrer et de s’arrêter progressivement. Cela limite les risques de perte de pas et rend les déplacements plus fluides. 3.5. Course maximale des axes . | Paramètre | Axe | Valeur | . | $130 | X | 200 mm | . | $131 | Y | 200 mm | . | $132 | Z | 200 mm | . 3.6. Autres paramètres importants . | Paramètre | Valeur | Signification | . | $0 | 10 µs | Durée des impulsions envoyées aux moteurs. | . | $1 | 25 ms | Temps pendant lequel les moteurs restent alimentés après un déplacement. | . | $3 | 2 | Inversion du sens de déplacement de l’axe Y. | . | $11 | 0,010 mm | Tolérance utilisée lors des changements de direction. | . | $12 | 0,002 mm | Tolérance de découpage des arcs en petits segments. | . | $13 | 0 | Affichage des positions en millimètres. | . | $30 | 1000 | Vitesse maximale de broche configurée. | . | $31 | 0 | Vitesse minimale de broche configurée. | . | $32 | 0 | Mode laser désactivé : fonctionnement en mode fraiseuse. | . 3.7. Résumé de la configuration . | Résolution : 800 impulsions/mm sur les trois axes. | Vitesse maximale X : 1000 mm/min. | Vitesse maximale Y : 1000 mm/min. | Vitesse maximale Z : 600 mm/min. | Accélération : 30 mm/s² sur les trois axes. | Course configurée : 200 mm par axe. | Mode laser : désactivé. | . ",
+    "url": "/audit.html#3-configuration-du-firmware-grbl",
+    
+    "relUrl": "/audit.html#3-configuration-du-firmware-grbl"
+  },"9": {
+    "doc": "Audit de la machine",
+    "title": "Audit de la machine",
+    "content": " ",
+    "url": "/audit.html",
+    
+    "relUrl": "/audit.html"
+  },"10": {
+    "doc": "Boîtier",
+    "title": "Boîtier",
+    "content": "Page d’exemple pour un sous-ensemble mécanique : dupliquez-la pour chaque sous-ensemble et renommez-la. ",
+    "url": "/conception/mecanique/boitier.html",
+    
+    "relUrl": "/conception/mecanique/boitier.html"
+  },"11": {
+    "doc": "Boîtier",
+    "title": "Rôle",
+    "content": "À quoi sert ce sous-ensemble ? Quelles contraintes du cahier des charges concerne-t-il ? . ",
+    "url": "/conception/mecanique/boitier.html#r%C3%B4le",
+    
+    "relUrl": "/conception/mecanique/boitier.html#rôle"
+  },"12": {
+    "doc": "Boîtier",
+    "title": "Conception",
+    "content": "Choix de forme, de matériau, d’assemblage (vis, clips, collage…). Montrez les itérations : ce qui n’a pas marché sur la version 1 et ce que vous avez changé. ",
+    "url": "/conception/mecanique/boitier.html#conception",
+    
+    "relUrl": "/conception/mecanique/boitier.html#conception"
+  },"13": {
+    "doc": "Boîtier",
+    "title": "Fabrication",
+    "content": "Procédé, réglages, temps de fabrication. Les fichiers sont dans le repo : impression 3D, découpe laser. ",
+    "url": "/conception/mecanique/boitier.html#fabrication",
+    
+    "relUrl": "/conception/mecanique/boitier.html#fabrication"
+  },"14": {
+    "doc": "Carte principale",
+    "title": "Carte principale",
+    "content": "Page d’exemple pour une carte électronique : dupliquez-la pour chaque carte ou module et renommez-la. ",
+    "url": "/conception/electronique/carte-principale.html",
+    
+    "relUrl": "/conception/electronique/carte-principale.html"
+  },"15": {
+    "doc": "Carte principale",
+    "title": "Rôle",
+    "content": "Que fait cette carte ? À quoi est-elle reliée ? . ",
+    "url": "/conception/electronique/carte-principale.html#r%C3%B4le",
+    
+    "relUrl": "/conception/electronique/carte-principale.html#rôle"
+  },"16": {
+    "doc": "Carte principale",
+    "title": "Schéma",
+    "content": " ",
+    "url": "/conception/electronique/carte-principale.html#sch%C3%A9ma",
+    
+    "relUrl": "/conception/electronique/carte-principale.html#schéma"
+  },"17": {
+    "doc": "Carte principale",
+    "title": "PCB",
+    "content": "Exemple : la carte du robot Otto du MakerSpace. Copiez vos fichiers .kicad_sch et .kicad_pcb dans docs/assets/kicad/, remplacez les noms de fichiers ci-dessus et supprimez les fichiers Otto-ESP32-XIAO-REFEREE. Pensez à recopier les fichiers quand la carte évolue : les originaux restent dans project/ecad/. ",
+    "url": "/conception/electronique/carte-principale.html#pcb",
+    
+    "relUrl": "/conception/electronique/carte-principale.html#pcb"
+  },"18": {
+    "doc": "Carte principale",
+    "title": "Nomenclature",
+    "content": "| Référence | Composant | Valeur / réf. exacte | Quantité | Source | . | U1 | Microcontrôleur | ESP32-S3-DevKitC-1 | 1 | … | . | R1-R4 | Résistance | 10 kΩ, 1/4 W | 4 | … | . ",
+    "url": "/conception/electronique/carte-principale.html#nomenclature",
+    
+    "relUrl": "/conception/electronique/carte-principale.html#nomenclature"
+  },"19": {
+    "doc": "Équipe et rôles",
+    "title": "Équipe et rôles",
+    "content": "Présentez l’équipe et la répartition des rôles, décidée dès le début du projet. Un rôle ne veut pas dire « seul autorisé à toucher à ça » : le responsable s’assure que sa partie avance, le backup peut prendre le relais en cas d’absence. Voir Constituer et organiser son équipe. ",
+    "url": "/equipe.html",
+    
+    "relUrl": "/equipe.html"
+  },"20": {
+    "doc": "Équipe et rôles",
+    "title": "Membres",
+    "content": "Une ligne par membre. Le compte GitHub permet de relier chacun à ses contributions. | Membre | Formation | Compte GitHub | . | Prénom Nom | … | @pseudo | . | Prénom Nom | … | @pseudo | . ",
+    "url": "/equipe.html#membres",
+    
+    "relUrl": "/equipe.html#membres"
+  },"21": {
+    "doc": "Équipe et rôles",
+    "title": "Rôles",
+    "content": "Un responsable et un backup par rôle. Supprimez les rôles qui ne concernent pas votre projet, ajoutez ceux qui manquent. Les rôles peuvent aussi se répartir par sous-ensemble plutôt que par domaine (par exemple « Pince », « Châssis », « Carte capteurs »), en reprenant le découpage de la page Conception. Chaque responsable suit alors son sous-ensemble dans toutes ses dimensions : mécanique, électronique et code. | Rôle | Responsable | Backup | Ce qu’il couvre | . | Mécanique / CAO | … | … | Conception, impression, assemblage | . | Électronique | … | … | Schéma, câblage, PCB | . | Logiciel / firmware | … | … | Code embarqué, tests logiciels | . | Coordination documentation | … | … | Cohérence du site, structure, relecture finale | . | Coordination / planning | … | … | Suivi des délais, animation des réunions | . ",
+    "url": "/equipe.html#r%C3%B4les",
+    
+    "relUrl": "/equipe.html#rôles"
+  },"22": {
+    "doc": "Équipe et rôles",
+    "title": "Fonctionnement",
+    "content": "Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ? Comment tranchez-vous un désaccord technique (vote, décision du responsable de la partie concernée, arbitrage par l’encadrant) ? . Suivi des tâches (optionnel) . Pour les équipes qui le souhaitent : suivez les tâches avec les issues et un tableau GitHub Projects, en assignant chaque tâche à un membre. Reliez le tableau à votre repo pour qu’il apparaisse dans l’onglet Projects. Si vous ne l’utilisez pas, supprimez cette section. Voir Gérer son projet avec GitHub : Issues et Projects. 📋 Tableau de suivi du projet . ",
+    "url": "/equipe.html#fonctionnement",
+    
+    "relUrl": "/equipe.html#fonctionnement"
+  },"23": {
+    "doc": "Étape 1 : préparation des pièces",
+    "title": "Étape 1 : préparation des pièces",
+    "content": "Page d’exemple : dupliquez-la pour chaque étape, renommez-la et changez nav_order. ",
+    "url": "/fabrication/etape-1.html",
+    
+    "relUrl": "/fabrication/etape-1.html"
+  },"24": {
+    "doc": "Étape 1 : préparation des pièces",
+    "title": "Matériel",
+    "content": ". | Pièces imprimées en 3D (voir les fichiers dans le repo) | Plaque de contreplaqué 3 mm découpée au laser | Tournevis, pince, fer à souder | . ",
+    "url": "/fabrication/etape-1.html#mat%C3%A9riel",
+    
+    "relUrl": "/fabrication/etape-1.html#matériel"
+  },"25": {
+    "doc": "Étape 1 : préparation des pièces",
+    "title": "Procédure",
+    "content": ". | Ébavurer les pièces imprimées. | Vérifier les dimensions critiques au pied à coulisse. | Poncer les chants de la découpe laser si nécessaire. | . Ajoutez une photo par action importante : placez-la dans docs/assets/images/ et insérez-la avec ![Description](../assets/images/ma-photo.jpg) (moins de 2 Mo par image). ",
+    "url": "/fabrication/etape-1.html#proc%C3%A9dure",
+    
+    "relUrl": "/fabrication/etape-1.html#procédure"
+  },"26": {
+    "doc": "Étape 1 : préparation des pièces",
+    "title": "Points d’attention",
+    "content": ". | Portez les équipements de protection adaptés à chaque machine. | . ",
+    "url": "/fabrication/etape-1.html#points-dattention",
+    
+    "relUrl": "/fabrication/etape-1.html#points-dattention"
+  },"27": {
+    "doc": "Étape 2 : assemblage",
+    "title": "Étape 2 : assemblage",
+    "content": "Page d’exemple : dupliquez-la pour chaque étape, renommez-la et changez nav_order. ",
+    "url": "/fabrication/etape-2.html",
+    
+    "relUrl": "/fabrication/etape-2.html"
+  },"28": {
+    "doc": "Étape 2 : assemblage",
+    "title": "Procédure",
+    "content": ". | Organiser tous les composants préparés à l’étape 1. | Assembler les pièces principales. | Fixer l’ensemble avec les vis M3. | . ",
+    "url": "/fabrication/etape-2.html#proc%C3%A9dure",
+    
+    "relUrl": "/fabrication/etape-2.html#procédure"
+  },"29": {
+    "doc": "Étape 2 : assemblage",
+    "title": "Vérifications",
+    "content": ". | Les pièces sont correctement alignées. | L’assemblage est stable. | . ",
+    "url": "/fabrication/etape-2.html#v%C3%A9rifications",
+    
+    "relUrl": "/fabrication/etape-2.html#vérifications"
+  },"30": {
+    "doc": "Étape 2 : assemblage",
+    "title": "Problèmes fréquents",
+    "content": "| Problème | Solution | . | Les pièces ne s’emboîtent pas | Vérifier la compensation de l’imprimante (trous trop petits) | . ",
+    "url": "/fabrication/etape-2.html#probl%C3%A8mes-fr%C3%A9quents",
+    
+    "relUrl": "/fabrication/etape-2.html#problèmes-fréquents"
+  },"31": {
+    "doc": "Études et choix techniques",
+    "title": "Études et choix techniques",
+    "content": "Le cahier des charges dit quoi faire, cette page explique comment et pourquoi : d’abord ce qui existe déjà, puis les tests rapides, puis les choix retenus. Si vous avez beaucoup de choix à documenter, faites une sous-page par choix (ajoutez has_children: true ici et parent: Études et choix techniques dans les sous-pages). ",
+    "url": "/etudes.html",
+    
+    "relUrl": "/etudes.html"
+  },"32": {
+    "doc": "Études et choix techniques",
+    "title": "Recherche de l’existant",
+    "content": "Projets du MakerSpace des années précédentes, projets en ligne (Hackaday, Instructables, GitHub…), produits du commerce : qu’est-ce qui fait déjà quelque chose de proche, et qu’est-ce que vous en retenez ? Citez vos sources. Voir Rechercher l’existant et étudier la faisabilité. | Solution étudiée | Source | Avantages | Inconvénients | Ce qu’on retient | . | Capteur de couleur TCS3200 | Projet Hackaday similaire | Simple, bien documenté | Sensible à la luminosité ambiante | À tester sous l’éclairage réel | . | Tri par poids (balance) | Produit du commerce | Fiable, peu de composants | Ne distingue pas verre et plastique de même poids | Écarté : ne répond pas au besoin | . | Vision par caméra | Forum robotique | Précis, flexible | Complexe à mettre en œuvre dans le délai | Écarté pour ce projet, piste pour une v2 | . ",
+    "url": "/etudes.html#recherche-de-lexistant",
+    
+    "relUrl": "/etudes.html#recherche-de-lexistant"
+  },"33": {
+    "doc": "Études et choix techniques",
+    "title": "Pré-étude de faisabilité",
+    "content": "Quels points techniques vous inquiétaient, et comment les avez-vous testés rapidement (montage sur platine d’essai, pièce imprimée de test…) ? Résultats ? Vous pouvez résumer ici et détailler les protocoles et mesures dans la page Tests et résultats, avec un lien vers la section concernée. Exemple : test du capteur de couleur sous l’éclairage réel sur 30 déchets : 27 correctement identifiés. ",
+    "url": "/etudes.html#pr%C3%A9-%C3%A9tude-de-faisabilit%C3%A9",
+    
+    "relUrl": "/etudes.html#pré-étude-de-faisabilité"
+  },"34": {
+    "doc": "Études et choix techniques",
+    "title": "Choix techniques",
+    "content": "Pour chaque choix difficile à remettre en cause (composant central, architecture, procédé de fabrication), répondez aux quatre questions ci-dessous. Appuyez-vous sur des arguments techniques : résultats de tests, performances, contraintes du cahier des charges. Voir Tracer ses choix techniques. Un diagramme FAST aide à passer d’une fonction du cahier des charges aux solutions possibles : . graph LR A[FP1 : trier les déchets] --&gt; B[Détecter le type de déchet] B --&gt; C1[Capteur de couleur] B --&gt; C2[Vision par caméra] B --&gt; C3[Tri par poids] C1 --&gt; D[Solution retenue] . Choix : titre du choix . Contexte : … . Options envisagées : … . Choix retenu et pourquoi : … . Compromis acceptés : … . ",
+    "url": "/etudes.html#choix-techniques",
+    
+    "relUrl": "/etudes.html#choix-techniques"
+  },"35": {
+    "doc": "Firmware",
+    "title": "Firmware",
+    "content": "Le firmware est le code qui tourne sur la carte électronique (Arduino, ESP32, Raspberry Pi Pico…) : il lit les capteurs, pilote les actionneurs, gère les communications. Supprimez cette page si votre projet n’en a pas. Si le code est conséquent, faites une sous-page par fonction (par exemple « Asservissement moteur », « Communication Bluetooth »). Voir Documenter son code et son firmware. ",
+    "url": "/conception/firmware.html",
+    
+    "relUrl": "/conception/firmware.html"
+  },"36": {
+    "doc": "Firmware",
+    "title": "Architecture du code",
+    "content": "Fonctionnement général : boucle principale, machine à états, interruptions. Un schéma (diagramme d’états, organigramme) aide beaucoup. ",
+    "url": "/conception/firmware.html#architecture-du-code",
+    
+    "relUrl": "/conception/firmware.html#architecture-du-code"
+  },"37": {
+    "doc": "Firmware",
+    "title": "Environnement",
+    "content": "Carte cible, framework (Arduino, ESP-IDF…), bibliothèques principales et leur rôle. Le projet se développe avec VSCode et PlatformIO : la procédure pour compiler et téléverser est dans le README du dossier firmware. 📁 Code du firmware . ",
+    "url": "/conception/firmware.html#environnement",
+    
+    "relUrl": "/conception/firmware.html#environnement"
+  },"38": {
+    "doc": "Fabrication et assemblage",
+    "title": "Fabrication et assemblage",
+    "content": "Cette section est un guide pour refaire votre projet : quelqu’un qui ne vous connaît pas doit pouvoir le reproduire en suivant les étapes dans l’ordre. Une étape par page, avec des photos prises pendant le montage. Voir Documenter l’assemblage et le montage. Listez le matériel, les outils et les machines nécessaires, puis les étapes. ",
+    "url": "/fabrication/",
+    
+    "relUrl": "/fabrication/"
+  },"39": {
+    "doc": "Fabrication et assemblage",
+    "title": "Fichiers de fabrication",
+    "content": ". | Fichiers pour l’impression 3D | Fichiers pour la découpe laser | . ",
+    "url": "/fabrication/#fichiers-de-fabrication",
+    
+    "relUrl": "/fabrication/#fichiers-de-fabrication"
+  },"40": {
+    "doc": "Conception",
+    "title": "Conception",
+    "content": "Une page par sous-système, pas une seule page pour toute la conception. Ce template propose un découpage par domaine (mécanique, électronique, firmware, software) avec un exemple de sous-système dans les deux premiers. Adaptez-le à votre projet : . | dupliquez une page d’exemple pour chaque sous-système (pince, châssis, carte capteurs…) ; | renommez ou supprimez les domaines qui ne vous concernent pas ; | si votre projet s’y prête mieux, découpez d’abord par sous-système, puis par domaine. | . Une sous-page se déclare avec parent: (et grand_parent: au niveau en dessous) dans son en-tête : inspirez-vous des pages d’exemple. ",
+    "url": "/conception/",
+    
+    "relUrl": "/conception/"
+  },"41": {
+    "doc": "Conception",
+    "title": "Architecture globale",
+    "content": "Présentez le projet découpé en sous-systèmes : un schéma bloc (image) et une phrase par bloc suffisent. Qui communique avec qui ? Qu’est-ce qui alimente quoi ? Exemple : le schéma ci-dessous est écrit en texte avec Mermaid : modifiez-le directement dans le fichier, ou remplacez-le par une image réalisée avec l’outil de votre choix (draw.io, Inkscape, papier scanné…). graph LR Batterie[Batterie] --&gt; Carte[Carte principale] Capteur[Capteur de couleur] --&gt; Carte Carte --&gt; Moteur[Moteur du trieur] Carte &lt;--&gt;|Bluetooth| Appli[Application mobile] . ",
+    "url": "/conception/#architecture-globale",
+    
+    "relUrl": "/conception/#architecture-globale"
+  },"42": {
+    "doc": "Étudiant 1",
+    "title": "Étudiant 1",
+    "content": "Remplacez « Étudiant 1 » par votre prénom et votre nom, dans le titre de la page (title:) et dans le parent: de chacune de vos séances : c’est ce qui relie vos séances à votre page. ",
+    "url": "/journal/etudiant-1/",
+    
+    "relUrl": "/journal/etudiant-1/"
+  },"43": {
+    "doc": "Étudiant 2",
+    "title": "Étudiant 2",
+    "content": "Remplacez « Étudiant 2 » par votre prénom et votre nom, dans le titre de la page (title:) et dans le parent: de chacune de vos séances : c’est ce qui relie vos séances à votre page. ",
+    "url": "/journal/etudiant-2/",
+    
+    "relUrl": "/journal/etudiant-2/"
+  },"44": {
+    "doc": "Journal de bord",
+    "title": "Journal de bord",
+    "content": "Chaque membre de l’équipe tient son propre journal : une page par séance de travail, pendant les heures prévues ou en dehors. 5 à 10 minutes en fin de séance suffisent. Ajouter une séance : . | copiez le fichier docs/journal/_modele-seance.md dans votre dossier (par exemple docs/journal/etudiant-1/) ; | renommez la copie avec la date du jour : 2026-09-23.md ; | remplissez l’en-tête (title, parent) et les trois rubriques. | . Commencez le titre par la date au format AAAA-MM-JJ : les séances s’afficheront alors dans l’ordre chronologique dans le menu. Voir Tenir un journal de bord. ",
+    "url": "/journal/",
+    
+    "relUrl": "/journal/"
+  },"45": {
+    "doc": "Mécanique",
+    "title": "Mécanique",
+    "content": "Vue d’ensemble de la partie mécanique. Le détail de chaque sous-ensemble va dans une sous-page (voir l’exemple Boîtier). Voir Documenter un système mécanique. Décrivez l’assemblage général : principales pièces, procédés de fabrication (impression 3D, découpe laser…), matériaux. 📁 Fichiers de CAO . ",
+    "url": "/conception/mecanique/",
+    
+    "relUrl": "/conception/mecanique/"
+  },"46": {
+    "doc": "Électronique",
+    "title": "Électronique",
+    "content": "Vue d’ensemble de la partie électronique : alimentation, microcontrôleur, capteurs, actionneurs. Le détail de chaque carte ou module va dans une sous-page (voir l’exemple Carte principale). Voir Documenter une carte électronique. Décrivez l’architecture électronique (un schéma bloc suffit) et le bilan d’alimentation (tension, consommation, autonomie). 📁 Fichiers KiCad . ",
+    "url": "/conception/electronique/",
+    
+    "relUrl": "/conception/electronique/"
+  },"47": {
+    "doc": "Accueil",
+    "title": "Nom du projet",
+    "content": "Remplacez le titre ci-dessus et le texte ci-dessous par une présentation de votre projet. Décrivez ici en quelques lignes l’objectif de votre projet. Quel est son but ? À qui est-il destiné ? Quel problème cherche-t-il à résoudre ? . Notre repo GitHub Notre projet sur Onshape . Remplacez le lien du bouton « Onshape » par le lien de partage de votre document. Le bouton « repo GitHub » utilise l’adresse renseignée dans docs/_config.yml. ",
+    "url": "/#nom-du-projet",
+    
+    "relUrl": "/#nom-du-projet"
+  },"48": {
+    "doc": "Accueil",
+    "title": "Le projet en 3D",
+    "content": "Exportez votre assemblage au format GLB (glTF binaire) depuis Onshape (clic droit sur l’onglet de l’assemblage &gt; Exporter), placez-le dans docs/assets/models/, remplacez Otto.glb ci-dessus par le nom de votre fichier, puis supprimez Otto.glb. Gardez le fichier sous 25 Mo. ",
+    "url": "/#le-projet-en-3d",
+    
+    "relUrl": "/#le-projet-en-3d"
+  },"49": {
+    "doc": "Accueil",
+    "title": "Poster",
+    "content": ". Remplacez docs/assets/images/poster.jpg par votre poster (image de moins de 2 Mo). ",
+    "url": "/#poster",
+    
+    "relUrl": "/#poster"
+  },"50": {
+    "doc": "Accueil",
+    "title": "Vidéo",
+    "content": "Remplacez docs/assets/images/intro_amiens.mp4 par votre vidéo : . | 1 min 30 au format vertical ; | présentation du projet, fonctionnement, vues du prototype, conclusion ; | moins de 25 Mo (exportez en 720p, par exemple avec HandBrake). | . Voir Créer le poster et la vidéo de présentation. ",
+    "url": "/#vid%C3%A9o",
+    
+    "relUrl": "/#vidéo"
+  },"51": {
+    "doc": "Accueil",
+    "title": "Accueil",
+    "content": "Ce site est le template de documentation de votre projet. Tout ce qui est marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui est marqué « À supprimer » est une consigne à retirer avant le rendu final. Le découpage des pages est un point de départ : ajoutez, renommez, divisez les pages selon les besoins de votre projet. Les guides pour prendre en main ce template sont sur le site de documentation du MakerSpace. ",
+    "url": "/",
+    
+    "relUrl": "/"
+  },"52": {
+    "doc": "Maitrîse de la machine",
+    "title": "11. Tests de déplacement des axes",
+    "content": "Nous avons réalisé plusieurs tests pour vérifier le fonctionnement des axes X, Y et Z à l’aide de commandes G-code. 11.1. Test de déplacement de l’axe X . Commande envoyée : . G91 G0 X100 . Cette commande demande un déplacement relatif de 100 mm sur l’axe X. 11.2. Test de déplacement de l’axe Y . Commande envoyée : . G91 G0 Y100 . Résultat observé : . | Axe | Position affichée | . | X | 00 | . | Y | 100 | . | Z | 00 | . L’axe Y a effectué un déplacement de 100 mm. 11.3. Test de déplacement de l’axe Z . Commande envoyée : . G91 G0 Z100 . A ce niveau nous avons eu un problèmes de limitations de distance. ",
+    "url": "/maitrise.html#11-tests-de-d%C3%A9placement-des-axes",
+    
+    "relUrl": "/maitrise.html#11-tests-de-déplacement-des-axes"
+  },"53": {
+    "doc": "Maitrîse de la machine",
+    "title": "12. Analyse d’un programme G-code",
+    "content": "Le G-code est un langage de programmation utilisé pour donner des instructions à une machine CNC. Chaque ligne correspond à une action ou à un déplacement. 12.1. Programme étudié . Voici le programme initial analysé : . G21 G90 G92 X0 Y0 Z0 G0 Z5 G0 X10 Y10 M3 S1000 G1 Z-1 F200 G1 X50 Y10 F600 G1 X50 Y50 G1 X10 Y50 G1 X10 Y10 G0 Z5 M5 G0 X0 Y0 M30 . 12.2. Explication des instructions . | Ligne | Code G | Explication | . | 1 | G21 G90 | Utilise les millimètres et les coordonnées absolues. | . | 2 | G92 X0 Y0 Z0 | Définit la position actuelle comme origine. | . | 3 | G0 Z5 | Remonte rapidement l’outil à 5 mm. | . | 4 | G0 X10 Y10 | Déplace rapidement l’outil au point X10 Y10. | . | 5 | M3 S1000 | Démarre la broche dans le sens horaire avec une consigne de vitesse de 1000. | . | 6 | G1 Z-1 F200 | Descend l’outil de 1 mm à une vitesse de 200 mm/min. | . | 7 | G1 X50 Y10 F600 | Déplace l’outil vers X50 Y10 à 600 mm/min. | . | 8 | G1 X50 Y50 | Déplace l’outil vers X50 Y50. | . | 9 | G1 X10 Y50 | Déplace l’outil vers X10 Y50. | . | 10 | G1 X10 Y10 | Ramène l’outil au point X10 Y10. | . | 11 | G0 Z5 | Remonte rapidement l’outil à 5 mm. | . | 12 | M5 | Arrête la rotation de la broche. | . | 13 | G0 X0 Y0 | Ramène l’outil à l’origine X0 Y0. | . | 14 | M30 | Termine le programme. | . 12.3. Les trois parties principales d’un programme . 1. L’en-tête . Cette partie prépare la machine avant le travail. Elle définit les unités, l’origine et la position de départ de l’outil. La broche ne tourne pas encore. | G21 : travaille en millimètres. | G90 : utilise les coordonnées absolues. | G92 X0 Y0 Z0 : place l’origine là où se trouve l’outil. | G0 Z5 : remonte rapidement l’outil à 5 mm. | G0 X10 Y10 : déplace l’outil vers le premier point. | M3 S1000 : démarre la broche dans le sens horaire. | . 2. La partie travail . C’est la partie où la machine réalise les déplacements nécessaires à l’usinage. La broche est activée et l’outil suit les coordonnées programmées. | G1 Z-1 F200 : descend l’outil de 1 mm dans la matière. | G1 X50 Y10 F600 : déplace l’outil vers la droite. | G1 X50 Y50 : déplace l’outil vers l’arrière. | G1 X10 Y50 : déplace l’outil vers la gauche. | G1 X10 Y10 : revient au point de départ. | . 3. La fin du programme . Cette partie permet de retirer l’outil de la matière, d’arrêter la broche et de ramener la machine à une position de sécurité. | G0 Z5 : remonte l’outil. | M5 : arrête la broche. | G0 X0 Y0 : ramène l’outil à l’origine. | M30 : termine le programme. | . ",
+    "url": "/maitrise.html#12-analyse-dun-programme-g-code",
+    
+    "relUrl": "/maitrise.html#12-analyse-dun-programme-g-code"
+  },"54": {
+    "doc": "Maitrîse de la machine",
+    "title": "Adaptation du programme pour un feutre",
+    "content": "L’objectif est d’adapter le programme initial afin de remplacer la fraise par un feutre. La machine ne réalisera donc plus un usinage, mais un tracé sur une surface. Modifications apportées . Les principales modifications sont les suivantes : . | Suppression de la commande G92 dans cette version du programme. | Suppression de la commande M3 car le feutre ne nécessite pas de rotation. | Suppression de la commande M5. | Réduction de la hauteur de sécurité à 2 mm. | Modification de la profondeur de contact à -0,5 mm. | Conservation des déplacements X et Y pour dessiner un carré. | . Programme adapté . G21 G90 G0 Z2 G0 X10 Y10 G1 Z-0.5 F200 G1 X50 Y10 F600 G1 X50 Y50 G1 X10 Y50 G1 X10 Y10 G0 Z2 G0 X0 Y0 M30 . Explication du tracé . En-tête . | G21 : travaille en millimètres. | G90 : utilise les coordonnées absolues. | G0 Z2 : place le feutre à 2 mm au-dessus de la surface. | G0 X10 Y10 : positionne le feutre au premier point du tracé. | . Partie travail . | G1 Z-0.5 F200 : descend le feutre jusqu’à la position de contact avec la surface. | G1 X50 Y10 F600 : trace le premier côté du carré vers la droite. | G1 X50 Y50 : trace le deuxième côté. | G1 X10 Y50 : trace le troisième côté vers la gauche. | G1 X10 Y10 : termine le carré en revenant au point de départ. | . Fin du programme . | G0 Z2 : relève le feutre. | G0 X0 Y0 : ramène l’outil à l’origine. | M30 : termine le programme. | . Fichier du programme : Carre-feutre.nc . Le programme final peut être enregistré dans un fichier nommé Carre-feutre.nc. G21 G90 G0 Z2 G0 X10 Y10 G1 Z-0.5 F200 G1 X50 Y10 F600 G1 X50 Y50 G1 X10 Y50 G1 X10 Y10 G0 Z2 G0 X0 Y0 M30 . Résultat . Le programme permet de tracer un carré de 40 mm de côté à l’aide du feutre. Les quatre sommets du carré sont : . | Point | Coordonnées | . | A | (10 ; 10) | . | B | (50 ; 10) | . | C | (50 ; 50) | . | D | (10 ; 50) | . La machine suit successivement ces quatre points avant de relever le feutre et de revenir à son origine. Votre navigateur ne supporte pas la lecture vidéo. ",
+    "url": "/maitrise.html#adaptation-du-programme-pour-un-feutre",
+    
+    "relUrl": "/maitrise.html#adaptation-du-programme-pour-un-feutre"
+  },"55": {
+    "doc": "Maitrîse de la machine",
+    "title": "7. Conclusion",
+    "content": "Cette étude nous a permis de découvrir le fonctionnement d’une fraiseuse CNC 3 axes, d’identifier ses principaux composants mécaniques et électroniques et de comprendre le rôle des paramètres du firmware GRBL. Nous avons également appris à utiliser les commandes G-code pour contrôler les déplacements de la machine. Enfin, nous avons adapté un programme initialement destiné au fraisage afin de réaliser un tracé au feutre sous la forme d’un carré. Cette manipulation nous a permis de mieux comprendre le fonctionnement d’une machine à commande numérique et les possibilités offertes par la programmation G-code. ",
+    "url": "/maitrise.html#7-conclusion",
+    
+    "relUrl": "/maitrise.html#7-conclusion"
+  },"56": {
+    "doc": "Maitrîse de la machine",
+    "title": "Maitrîse de la machine",
+    "content": " ",
+    "url": "/maitrise.html",
+    
+    "relUrl": "/maitrise.html"
+  },"57": {
+    "doc": "Objectifs du projet",
+    "title": "Objectifs du projet",
+    "content": "Cette page pose le besoin avant toute solution technique : on y dit quoi faire, pas comment. Répondez aux questions de chaque section, puis supprimez-les. Voir Définir son besoin et son cahier des charges. ",
+    "url": "/objectifs.html",
+    
+    "relUrl": "/objectifs.html"
+  },"58": {
+    "doc": "Objectifs du projet",
+    "title": "Contexte",
+    "content": "D’où vient le projet ? Qui l’a demandé ? Dans quel cadre (cours, concours, commande) ? . ",
+    "url": "/objectifs.html#contexte",
+    
+    "relUrl": "/objectifs.html#contexte"
+  },"59": {
+    "doc": "Objectifs du projet",
+    "title": "Problème et public cible",
+    "content": "Quel problème cherchez-vous à résoudre ? Pour qui ? Dans quelles conditions d’utilisation ? . ",
+    "url": "/objectifs.html#probl%C3%A8me-et-public-cible",
+    
+    "relUrl": "/objectifs.html#problème-et-public-cible"
+  },"60": {
+    "doc": "Objectifs du projet",
+    "title": "Cahier des charges",
+    "content": "Listez les fonctions attendues avec des critères mesurables : FP pour une fonction principale (ce que le projet doit faire), FC pour une fonction contrainte (ce à quoi il doit s’adapter). Flexibilité : de F0 (impératif) à F3 (négociable). Exemple : . | Fonction | Critère | Niveau attendu | Flexibilité | . | FP1 : trier les déchets | Taux de tri correct | ≥ 80 % sur 20 essais | F1 | . | FP2 : informer le visiteur | Lisibilité du panneau | Lisible à 2 m | F2 | . | FC1 : s’alimenter | Autonomie sur batterie | ≥ 4 h | F0 | . | FC2 : s’intégrer au tapis | Largeur | ≤ 1 m | F0 | . ",
+    "url": "/objectifs.html#cahier-des-charges",
+    
+    "relUrl": "/objectifs.html#cahier-des-charges"
+  },"61": {
+    "doc": "Positionnement",
+    "title": "11. CAO",
+    "content": "Nous avons réalisé une piece en 3D. ",
+    "url": "/positionnement.html#11-cao",
+    
+    "relUrl": "/positionnement.html#11-cao"
+  },"62": {
+    "doc": "Positionnement",
+    "title": "11. Découpe laser",
+    "content": ". ",
+    "url": "/positionnement.html#11-d%C3%A9coupe-laser",
+    
+    "relUrl": "/positionnement.html#11-découpe-laser"
+  },"63": {
+    "doc": "Positionnement",
+    "title": "Positionnement",
+    "content": " ",
+    "url": "/positionnement.html",
+    
+    "relUrl": "/positionnement.html"
+  },"64": {
+    "doc": "Software",
+    "title": "Software",
+    "content": "Le software est l’application qui tourne sur un ordinateur, un téléphone ou dans un navigateur : interface de contrôle, affichage ou traitement des données envoyées par la carte. Supprimez cette page si votre projet n’en a pas. Voir Documenter son code et son firmware. ",
+    "url": "/conception/software.html",
+    
+    "relUrl": "/conception/software.html"
+  },"65": {
+    "doc": "Software",
+    "title": "Rôle de l’application",
+    "content": "Que fait l’application ? Qui l’utilise ? Ajoutez une capture d’écran de l’interface. ",
+    "url": "/conception/software.html#r%C3%B4le-de-lapplication",
+    
+    "relUrl": "/conception/software.html#rôle-de-lapplication"
+  },"66": {
+    "doc": "Software",
+    "title": "Communication avec la carte",
+    "content": "Comment l’application échange-t-elle avec le firmware (USB série, Bluetooth, Wi-Fi) ? Quel format de messages ? . ",
+    "url": "/conception/software.html#communication-avec-la-carte",
+    
+    "relUrl": "/conception/software.html#communication-avec-la-carte"
+  },"67": {
+    "doc": "Software",
+    "title": "Environnement",
+    "content": "Langage, bibliothèques, comment installer et lancer l’application. 📁 Code du software . ",
+    "url": "/conception/software.html#environnement",
+    
+    "relUrl": "/conception/software.html#environnement"
+  },"68": {
+    "doc": "Tests et résultats",
+    "title": "Tests et résultats",
+    "content": "Cette page apporte la preuve que votre projet répond au cahier des charges. Reprenez les critères de la page Objectifs du projet et écrivez un protocole de test pour chacun, puis notez les résultats, y compris les échecs. Voir Documenter les tests et résultats. ",
+    "url": "/tests.html",
+    
+    "relUrl": "/tests.html"
+  },"69": {
+    "doc": "Tests et résultats",
+    "title": "Synthèse",
+    "content": "Un tableau récapitulatif des critères testés. Exemple : . | Critère | Attendu | Mesuré | Validé | . | Taux de tri correct | ≥ 80 % sur 20 essais | 85 % | ✅ | . | Autonomie sur batterie | ≥ 4 h | 3 h 30 | ❌ | . ",
+    "url": "/tests.html#synth%C3%A8se",
+    
+    "relUrl": "/tests.html#synthèse"
+  },"70": {
+    "doc": "Tests et résultats",
+    "title": "Test : taux de tri correct",
+    "content": "Exemple de protocole : dupliquez cette section pour chaque critère testé. Critère visé : ≥ 80 % sur 20 essais (voir le cahier des charges). Méthode : déposer 20 déchets connus un par un, noter la catégorie détectée. Conditions : éclairage de la salle d’exposition, température ambiante. | Essai | Déchet réel | Détection | Correct ? | . | 1 | Plastique | Plastique | ✅ | . | 2 | Verre | Métal | ❌ | . | … | … | … | … | . Résultat : . \\[\\tau = \\frac{n_{\\text{corrects}}}{n_{\\text{essais}}} = \\frac{17}{20} = 85\\,\\%\\] Critère atteint. Les 3 erreurs concernent des bouteilles en verre teinté. ",
+    "url": "/tests.html#test--taux-de-tri-correct",
+    
+    "relUrl": "/tests.html#test--taux-de-tri-correct"
+  },"71": {
+    "doc": "Tests et résultats",
+    "title": "Test : autonomie sur batterie",
+    "content": "Les formules s’écrivent en LaTeX entre $$ : seules sur leur ligne (avec une ligne vide avant et après) elles sont centrées, dans une phrase elles restent dans le texte. Le $ simple ne fonctionne pas sur le site. Avec une batterie de capacité \\(C = 2000\\ \\text{mAh}\\) et un courant moyen mesuré de \\(I_{\\text{moy}} = 570\\ \\text{mA}\\), l’autonomie théorique vaut : . \\[t = \\frac{C}{I_{\\text{moy}}} = \\frac{2000}{570} \\approx 3{,}5\\ \\text{h}\\] Mesurée : 3 h 30, critère non atteint (≥ 4 h). Piste : mise en veille du capteur entre deux déchets. Télécharger les données (CSV) Le graphique est tracé à partir du fichier docs/assets/data/decharge-batterie.csv : première colonne pour l’axe X, une colonne par courbe, les noms des colonnes servent de légende. Exportez vos mesures en CSV (tableur, moniteur série…), placez le fichier dans docs/assets/data/ et changez le nom dans l’include. Options : type=\"bar\" pour un histogramme, type=\"scatter\" pour des points seuls. ",
+    "url": "/tests.html#test--autonomie-sur-batterie",
+    
+    "relUrl": "/tests.html#test--autonomie-sur-batterie"
+  }
+}
