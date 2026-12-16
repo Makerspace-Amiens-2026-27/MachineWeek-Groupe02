@@ -21,7 +21,7 @@ permalink: /
 {: .a_modifier }
 > Une fraiseuse CNC est un portique XYZ piloté en G-code : trois axes motorisés qui amènent un outil à une position précise. Remplacer la fraise par un autre outil suffit à lui confier une tout autre tâche.
 
-Pendant une semaine, chaque équipe prend en main une fraiseuse VEVOR 3018, apprend à la régler et à la piloter, valide cette maîtrise en fraisant une pièce en mousse, puis la détourne vers une autre application : un outil monté sur l’axe Z, commandé depuis le G-code, et un programme Python (écrit avec l’aide de l’IA) qui génère ce G-code.
+Chaque équipe prend en main une fraiseuse VEVOR 3018, apprend à la régler et à la piloter, valide cette maîtrise en fraisant une pièce en mousse, puis la détourne vers une autre application : un outil monté sur l’axe Z, commandé depuis le G-code, et un programme Python (écrit avec l’aide de l’IA) qui génère ce G-code.
 
 Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
 À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
