@@ -19,8 +19,11 @@ title: Équipe et rôles
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
+| Blaise BRUNET | BAchelor 2 Amiens | [@pseudo](https://github.com/pseudo) |
+| Irfane YESSOUFOU | BAchelor 2 Amiens | [@Irfane02-web](https://github.com/Irfane02-web) |
+| Pauline DUHAMEL |Bach AgriTec 005 | [@pseudo](https://github.com/pseudo) |
+| Lhynne GUEMENE | Bach AgriTec 005 | [@pseudo](https://github.com/pseudo) |
+| Jean-Baptiste SOUDAIN  |Bach AgriTec 005  | [@pseudo](https://github.com/pseudo) |
 
 ## Rôles
 
@@ -35,11 +38,11 @@ title: Équipe et rôles
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | Lhynne | Pauline| Conception, impression, assemblage |
+| Électronique | Jean-Baptiste | Blaise| Schéma, câblage, PCB |
+| Logiciel / firmware | Irfane | Blaise | Code embarqué, tests logiciels |
+| Coordination documentation | Irfane | Blaise | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Lhynne | Irfane | Suivi des délais, animation des réunions |
 
 ## Fonctionnement
 
