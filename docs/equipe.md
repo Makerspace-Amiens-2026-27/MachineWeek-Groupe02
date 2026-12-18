@@ -6,55 +6,37 @@ title: Équipe et rôles
 
 # Équipe et rôles
 
-{: .a_supprimer }
-> Présentez l'équipe et la répartition des rôles, décidée **dès le début** du projet.
-> Un rôle ne veut pas dire « seul autorisé à toucher à ça » : le responsable
-> s'assure que sa partie avance, le backup peut prendre le relais en cas d'absence.
-> Voir [Constituer et organiser son équipe](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/constituer-organiser-equipe/).
 
-## Membres
 
-{: .a_modifier }
-> Une ligne par membre. Le compte GitHub permet de relier chacun à ses contributions.
+## Membre
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
+| Blaise BRUNET | BAchelor 2 Amiens | [@pseudo](https://github.com/pseudo) |
+| Irfane YESSOUFOU | BAchelor 2 Amiens | [@Irfane02-web](https://github.com/Irfane02-web) |
+| Pauline DUHAMEL |Bach AgriTec 005 | [@pseudo](https://github.com/pseudo) |
+| Lhynne GUEMENE | Bach AgriTec 005 | [@pseudo](https://github.com/pseudo) |
+| Jean-Baptiste SOUDAIN  |Bach AgriTec 005  | [@pseudo](https://github.com/pseudo) |
 
 ## Rôles
 
-{: .a_modifier }
-> Un responsable **et** un backup par rôle. Supprimez les rôles qui ne concernent
-> pas votre projet, ajoutez ceux qui manquent.
->
-> Les rôles peuvent aussi se répartir **par sous-ensemble** plutôt que par domaine
-> (par exemple « Pince », « Châssis », « Carte capteurs »), en reprenant le découpage
-> de la page **Conception**. Chaque responsable suit alors son sous-ensemble dans
-> toutes ses dimensions : mécanique, électronique et code.
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | Lhynne | Pauline| Conception, impression, assemblage |
+| Électronique | Jean-Baptiste | Blaise| Schéma, câblage, PCB |
+| Logiciel / firmware | Irfane | Blaise | Code embarqué, tests logiciels |
+| Coordination documentation | Irfane | Blaise | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Lhynne | Irfane | Suivi des délais, animation des réunions |
 
 ## Fonctionnement
 
-{: .a_modifier }
-> Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ?
-> Comment tranchez-vous un désaccord technique (vote, décision du responsable de la
-> partie concernée, arbitrage par l'encadrant) ?
+Chaque début de séance nous nous réunissions pour savoir comment nous voulions avancer chacun de notre côté. Nous avons eu des quiproquos et des difficultés à s’imposer chacun dans le groupe donc la répartition finale n’a pas été homogène. Bien que nous n’ayons pas réussi cet exercice nous avions toujours la volonté de bien faire, nous avons chacun discuter régulièrement de l’avancée du projet. L’objectif du groupe était de mené à bien notre projet mais notre timidité a pris le dessus. Pour faire des choix décisifs nous nous réunissions tous ensemble pour décider avec la majorité ce que nous allions faire. Lorsque nous avons rencontré des difficultés ou des problèmes sur la fraiseuse nous avons pris le temps par deux ou trois de réfléchir aux possibles solutions puis nous faisions un bilan au reste du groupe. 
 
-### Suivi des tâches (optionnel)
+ 
 
-{: .a_modifier }
-> Pour les équipes qui le souhaitent : suivez les tâches avec les **issues** et un
-> tableau **GitHub Projects**, en assignant chaque tâche
-> à un membre. Reliez le tableau à votre repo pour qu'il apparaisse dans l'onglet
-> Projects. Si vous ne l'utilisez pas, supprimez cette section.
-> Voir [Gérer son projet avec GitHub : Issues et Projects](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/gerer-projet-github/).
+A la fin de chaque séance nous prenions le temps d’échanger face aux difficultés rencontrer, à l’avancée du projet et au programme du lendemain. Chacun prenait le temps de parler de sa partie et d’expliquer au reste du groupe ce qui avait été réaliser dans la journée. Régulièrement nous prenions le temps d’échanger pour permettre de trouver des solutions à nos problèmes.  
 
-[📋 Tableau de suivi du projet]({{ site.gh_edit_repository }}/projects){: .btn }
+Une fois le projet fini nous nous sommes rendu compte, donc trop tard, que notre méthode ne fonctionnait pas pour notre groupe. Une répartition différente du travail, une anticipation et une communication plus adaptés aurait été plus adaptés. 
+
+

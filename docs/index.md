@@ -5,31 +5,39 @@ title: Accueil
 permalink: /
 ---
 
-{: .a_supprimer }
-> Ce site est le **template de documentation** de votre projet. Tout ce qui est
-> marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui
-> est marqué « À supprimer » est une consigne à retirer avant le rendu final.
->
-> Le découpage des pages est un **point de départ** : ajoutez, renommez, divisez
-> les pages selon les besoins de votre projet.
->
+
 > Les guides pour prendre en main ce template sont sur le
 > [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
 
-# Nom du projet
+#  Dessiner en pointillé
 
-{: .a_modifier }
-> Remplacez le titre ci-dessus et le texte ci-dessous par une présentation de votre projet.
+    Dessiner en pointillé
 
-Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
-À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
+# Présentation du projet
 
-[Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Notre projet sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
+## Objectif du projet
 
-{: .a_modifier }
-> Remplacez le lien du bouton « Onshape » par le lien de partage de votre document.
-> Le bouton « repo GitHub » utilise l'adresse renseignée dans `docs/_config.yml`.
+Notre projet consiste à détourner l'utilisation d'une fraiseuse CNC VEVOR 3018 pour la transformer en une machine capable de réaliser des dessins automatiquement. Pour cela, nous remplaçons la fraise habituelle par un stylo fixé sur l'axe Z de la machine.
+
+Grâce à un programme développé en Python, nous pouvons générer du G-code qui permet de commander les déplacements des trois axes (X, Y et Z) afin de reproduire différentes formes, figures géométriques et dessins sur une feuille.
+
+## But du projet
+
+Le but est de découvrir le fonctionnement d'une machine CNC, de comprendre le langage G-code et d'apprendre à programmer ses déplacements pour réaliser des dessins précis et automatisés.
+
+Ce projet nous permet également d'explorer une autre utilisation possible d'une fraiseuse CNC, en montrant qu'en changeant simplement l'outil et le programme de commande, une même machine peut répondre à différents besoins.
+
+## Public concerné et utilité
+
+Ce projet est destiné aux étudiants, aux personnes intéressées par la fabrication numérique et à toute personne souhaitant découvrir le fonctionnement des machines CNC.
+
+Il permet de rendre la programmation et la fabrication numérique plus accessibles grâce à une application concrète, visuelle et facile à comprendre.
+
+[Notre repo GitHub]({{ https://github.com/Makerspace-Amiens/template-project }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+
+
+[Cliquer ici pour visualiser mon projet 3D sur Onshape](https://cad.onshape.com/documents/ef5a015edb4e7dd8cfde164c/w/d1309fc22e5323f3264e16eb/e/389dee30abe7cd579121cf44){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+
 
 ## Le projet en 3D
 
@@ -43,19 +51,12 @@ Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
 
 ## Poster
 
-![Poster du projet](assets/images/poster.jpg)
-
-{: .a_modifier }
-> Remplacez `docs/assets/images/poster.jpg` par votre poster (image de moins de **2 Mo**).
+![Poster du projet](assets/images/dessin.png)
+![Poster du projet](assets/images/dessin1.png)
+![Poster du projet](assets/images/image3.jpeg)
 
 ## Vidéo
 
-<video src="assets/images/intro_amiens.mp4" controls title="Présentation du projet" style="width: 100%;"></video>
+<video src="assets/images/vidéo.mp4" controls title="Présentation du projet" style="width: 100%;"></video>
 
-{: .a_modifier }
-> Remplacez `docs/assets/images/intro_amiens.mp4` par votre vidéo :
-> - 1 min 30 au format vertical ;
-> - présentation du projet, fonctionnement, vues du prototype, conclusion ;
-> - moins de **25 Mo** (exportez en 720p, par exemple avec HandBrake).
->
 > Voir [Créer le poster et la vidéo de présentation](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/poster-video-presentation/).
