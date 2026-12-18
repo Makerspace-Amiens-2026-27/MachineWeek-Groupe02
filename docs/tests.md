@@ -7,7 +7,7 @@ title: Tests et résultats
 
 # Tests et résultats
 
-Cette page présente les différents essais réalisés sur notre machine CNC VEVOR 3018 après sa transformation en machine de dessin. Ces tests nous ont permis d'identifier certains problèmes et d'apporter des modifications afin d'améliorer le fonctionnement de notre système.
+Cette page présente les différents essais réalisés sur notre machine CNC VEVOR 3018, après sa transformation en machine de dessin. Ces tests nous ont permis d'identifier certains problèmes et d'apporter des modifications afin d'améliorer le fonctionnement de notre système.
 
 ## Synthèse
 
